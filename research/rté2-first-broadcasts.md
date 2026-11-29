@@ -1,2 +1,1 @@
-<h1>RTÉ2's First Broadcasts</h1>
-<p>On the day RTÉ2 was born, it was a big deal in Ireland! Can't wait to find out what fun shows they had.</p>
+Continuing my research on the first broadcasts of RTÉ2. I'm excited to find out what kinds of shows and programs were featured back then.
